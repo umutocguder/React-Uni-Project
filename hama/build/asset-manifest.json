@@ -1,0 +1,22 @@
+{
+  "files": {
+    "main.css": "/static/css/main.801bbbbf.chunk.css",
+    "main.js": "/static/js/main.bde4a9b7.chunk.js",
+    "main.js.map": "/static/js/main.bde4a9b7.chunk.js.map",
+    "runtime-main.js": "/static/js/runtime-main.cef28d53.js",
+    "runtime-main.js.map": "/static/js/runtime-main.cef28d53.js.map",
+    "static/js/2.ff73d07d.chunk.js": "/static/js/2.ff73d07d.chunk.js",
+    "static/js/2.ff73d07d.chunk.js.map": "/static/js/2.ff73d07d.chunk.js.map",
+    "static/js/3.9a58799a.chunk.js": "/static/js/3.9a58799a.chunk.js",
+    "static/js/3.9a58799a.chunk.js.map": "/static/js/3.9a58799a.chunk.js.map",
+    "index.html": "/index.html",
+    "static/css/main.801bbbbf.chunk.css.map": "/static/css/main.801bbbbf.chunk.css.map",
+    "static/js/2.ff73d07d.chunk.js.LICENSE.txt": "/static/js/2.ff73d07d.chunk.js.LICENSE.txt"
+  },
+  "entrypoints": [
+    "static/js/runtime-main.cef28d53.js",
+    "static/js/2.ff73d07d.chunk.js",
+    "static/css/main.801bbbbf.chunk.css",
+    "static/js/main.bde4a9b7.chunk.js"
+  ]
+}

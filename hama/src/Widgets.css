@@ -1,0 +1,58 @@
+.widgets {
+  flex: 0.001;
+}
+.widgets__input {
+  display: flex;
+  align-items: center;
+  background-color: white;
+  padding: 10px;
+  border-radius: 20px;
+  margin-top: 10px;
+  margin-left: 10px;
+  width: 80%;
+  margin:auto;
+  max-width:100px
+}
+.widgets__input > input {
+  border: none;
+  background-color: white;
+  margin-top:50px ;
+}
+.widgets__searchIcon {
+  color: gray;
+  margin-top:50px ;
+  width: 80%;
+}
+  .widgets__widgetContainer {
+    margin-top: 15px;
+    margin-left: 10px;
+    padding: 20px;
+    background-color: #f5f8fa;
+    border-radius: 20px;
+  }
+  .widgets__widgetContainer > h2 {
+    font-size: 18px;
+    font-weight: 800;
+  }
+  .svg{
+    margin-top: 15px;
+    margin-left: 20px;
+    padding: 20px;
+    align-items: center;
+  }
+.sidebar_tweet {
+  background-color: #e0ece4!important;
+  border: none !important;
+  color: white !important;
+  font-weight: 900 !important;
+  text-decoration: none !important;
+  text-transform: inherit !important;
+  border-radius: 30px !important;
+  height: 50px !important;
+  margin-top: 20px !important;
+  margin-left: 50px !important;
+  margin-right: 5px !important;
+}
+.sidebar_tweet a {
+  text-decoration: none;
+}

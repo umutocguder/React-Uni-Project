@@ -1,0 +1,27 @@
+.sidebar{
+flex:0.3;
+margin: 0; height: 100%; overflow: hidden;
+min-width: 250px;
+margin-top: -50px;
+padding-left: 20px;
+padding-right: 20px;
+color: black;
+position: sticky;
+top: 0;
+background-color: white;
+z-index: 100;
+border: 1px solid var white;
+padding: 15px 20px;
+}
+.a{
+    text-decoration: none;
+    color: black;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+.iconnn{
+
+    height: 56;
+}

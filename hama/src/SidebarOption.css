@@ -1,0 +1,26 @@
+.sidebarOption{
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    text-decoration: none;
+    color: black;
+
+}
+.sidebarOption:hover{
+background-color: #7579e7;
+border-radius: 30px;
+color:  #9ab3f5;
+transition:color 100ms ease-out;
+text-decoration: none;
+}
+.sidebarOption > .MuiSvgIcon-root{
+    padding:20px;
+}
+.sidebarOption > h2{
+    font-weight: 800;
+    font-size: 20px;
+    margin-right: 20px;
+}
+.sidebarOption > :active{
+    color:#fcd222 ;
+}

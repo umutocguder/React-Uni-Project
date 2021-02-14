@@ -1,0 +1,69 @@
+.feed{
+    flex:  0.8px;
+}
+.feed::-webkit-scrollbar{
+
+    display: none;
+}
+.reactlogo{
+    border-radius: 8px;
+    max-width: 20%;
+    height: auto;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 50%;
+
+}
+.imagess{
+    position: sticky;
+    top: 0;
+    background-color: white;
+    z-index: 100;
+    border: 1px solid white;
+    padding: 15px 20px;
+}
+.qqq{
+    margin-top: 10px;
+    margin-block-end: 50px;
+    text-align: center;
+        font-size: 7.5rem;
+      color: #fcedd8;
+         font-family: 'Niconne', cursive;
+    text-shadow: 5px 5px 0px #9ab3f5, 
+                10px 10px 0px #fcd222, 
+                15px 15px 0px #e0ece4, 
+                20px 20px 0px #3c5160, 
+                25px 25px 0px #172d3f, 
+                30px 30px 0px #7579e7, 
+                35px 35px 0px #7579e7, 
+                40px 40px 0px #7579e7, 
+                45px 45px 0px #7579e7;
+}
+
+p{
+  font-family: "Helvetica";
+  font-size:0.4rem;
+}
+.Button{
+    text-decoration: none;
+    color: black;
+}
+
+.feed{
+
+
+    -ms-overflow-style: none;
+    scrollbar-width:none ;
+}
+.feed__header{
+top:0;
+background-color: white;
+z-index: 100;
+border:1px solid  black ; 
+}
+
+.feed__header>h2{
+    font-size: 20px;
+    font-weight: 800;
+    }
